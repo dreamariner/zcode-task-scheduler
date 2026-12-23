@@ -2,7 +2,7 @@
 id: "001"
 type: feat
 title: 任务调度面板（投递式执行）
-status: doing
+status: in-progress
 priority: P1
 labels: [plugin, scheduler, zcode]
 created: 2026-11-09

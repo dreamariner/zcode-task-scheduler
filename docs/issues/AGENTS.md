@@ -10,18 +10,22 @@
 | `refactor` | 重构 |
 | `docs` | 文档 |
 
-| status 取值 | 含义 |
+| status | 含义 |
 |---|---|
-| `open` | 未开始 |
-| `doing` | 进行中 |
-| `blocked` | 被阻塞 |
-| `done` | 已完成 |
+| `todo` | 已登记，尚未评审或未开始 |
+| `in-progress` | 正在开发 |
+| `review` | 开发完成，待验收或评审 |
+| `done` | 验收通过，已完成 |
+| `blocked` | 被外部条件阻塞，须在 issue 内写明阻塞项 |
+| `cancelled` | 主动取消，须写明取消原因 |
+| `deprecated` | 因架构或需求演进整体失效，保留档案不再执行 |
+| `superseded` | 被另一个 issue 取代，related 须指明取代者 |
 
 ## 清单
 
 | 编号 | 标题 | 状态 |
 |---|---|---|
-| 001 | [feat: 夜间任务调度面板](001-feat-夜间任务调度面板.md) | doing |
+| 001 | [feat: 夜间任务调度面板](001-feat-夜间任务调度面板.md) | in-progress |
 
 ## 写作要求
 
